@@ -6,6 +6,15 @@
 <title>Retype PDF editor</title>
 <meta name="description" content="Retype edits any PDF in its own font. Fully offline, completely free, right on your phone.">
 <meta name="claude:search" content="A product website for Retype, an Android app that edits any PDF in its own font. It covers retyping lines and paragraphs, signing, stamps, markup, find and replace, smart fields and 30 PDF tools, all working fully offline and free. Clean white and indigo landing page with an elegant serif headline, a phone mockup playing real app footage and subtle scroll animation.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2324308f'/%3E%3Ctext x='29' y='47' font-family='Georgia,serif' font-size='42' fill='white' text-anchor='middle'%3ER%3C/text%3E%3Crect x='46' y='14' width='4' height='36' rx='2' fill='white'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://syntax-error002.github.io/retype-opensource--offlinePDFeditor/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Retype: edit any PDF in its own font">
+<meta property="og:description" content="Fully offline, completely free, right on your phone.">
+<meta property="og:url" content="https://syntax-error002.github.io/retype-opensource--offlinePDFeditor/">
+<meta property="og:image" content="https://syntax-error002.github.io/retype-opensource--offlinePDFeditor/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -168,6 +177,26 @@ footer{border-top:1px solid var(--line);padding-block:34px;font-size:14px;color:
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
 footer .logo{font-size:22px;color:var(--ink)}
 
+.navr{display:flex;align-items:center;gap:8px}
+.gh{display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:0 12px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:14px;font-variant-numeric:tabular-nums;transition:background .2s}
+.gh:hover{background:var(--paper)}.stars:empty{display:none}
+.sub{margin-top:14px;font-size:13.5px;color:var(--mute)}
+.btn .cnt{font-variant-numeric:tabular-nums;padding-left:10px;margin-left:2px;border-left:1px solid var(--line);color:var(--mute)}
+.how h2{max-width:14em}
+.flow{list-style:none;padding:0;margin:clamp(40px,5vw,64px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);position:relative}
+.flow::before{content:"";position:absolute;top:22px;left:22px;right:22px;height:1px;background:linear-gradient(90deg,var(--ac),var(--line))}
+.flow li{position:relative}
+.dot{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1px solid var(--ac);color:var(--ac);font:400 22px/1 "Instrument Serif",serif;margin-bottom:22px;position:relative}
+.flow h4{margin:0 0 8px;font-size:18px;font-weight:600}
+.flow p{color:var(--mute);max-width:24em}
+@media(max-width:760px){.flow{grid-template-columns:minmax(0,1fr)}.flow::before{display:none}}
+footer .wrap{align-items:flex-start}
+footer p{margin-top:8px}
+footer .logo i{width:2px;height:18px;background:var(--ac)}
+.fl{display:flex;flex-wrap:wrap;gap:8px 24px;position:static;backdrop-filter:none;-webkit-backdrop-filter:none;background:none;border:0}
+.fl a{text-decoration:none;color:var(--mute)}.fl a:hover{color:var(--ink)}
+@media(max-width:760px){.navr .btn{display:none}}
+
 /* reveal */
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .js .rv.in{opacity:1;transform:none}
@@ -195,8 +224,8 @@ footer .logo{font-size:22px;color:var(--ink)}
 
 <nav id="nav"><div class="wrap">
  <a class="logo" href="#top" aria-label="Retype home">Retype<i></i></a>
- <ul><li><a href="#features">Features</a></li><li><a href="#tools">Tools</a></li><li><a href="#privacy">Privacy</a></li></ul>
- <a class="btn" href="https://qgxhbwqxkwtwonbossxm.supabase.co/storage/v1/object/public/downloads/Retype.apk">Get the app</a>
+ <ul><li><a href="#features">Features</a></li><li><a href="#how">How it works</a></li><li><a href="#tools">Tools</a></li><li><a href="#privacy">Privacy</a></li></ul>
+ <div class="navr"><a class="gh" href="https://github.com/syntax-error002/retype-opensource--offlinePDFeditor" target="_blank" rel="noopener" aria-label="Retype on GitHub"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="stars" data-stars></span></a><a class="btn" href="https://qgxhbwqxkwtwonbossxm.supabase.co/storage/v1/object/public/downloads/Retype.apk">Get the app</a></div>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
@@ -208,6 +237,7 @@ footer .logo{font-size:22px;color:var(--ink)}
    <a class="btn" href="https://qgxhbwqxkwtwonbossxm.supabase.co/storage/v1/object/public/downloads/Retype.apk">Download for free <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 2v10M3.5 7.5 8 12l4.5-4.5M2.5 14.5h11"/></svg></a>
    <a class="btn ghost" href="https://github.com/syntax-error002/retype-opensource--offlinePDFeditor" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="m8 1.8 1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.6l-3.8 2 .7-4.3-3.1-3 4.3-.6L8 1.8z"/></svg> Star on GitHub</a>
   </div>
+  <p class="sub fade" style="animation-delay:.95s">Free Android APK · Open on GitHub</p>
   <div class="facts fade" style="animation-delay:1s">
    <span><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 7.5a11 11 0 0 1 16 0M4.8 10.6a7 7 0 0 1 10.4 0M7.6 13.6a3 3 0 0 1 4.8 0M3 3l14 14"/></svg>Fully offline</span>
    <span><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="7.5"/><path d="m6.8 10.2 2.2 2.2 4.2-4.6"/></svg>Completely free</span>
@@ -243,6 +273,15 @@ footer .logo{font-size:22px;color:var(--ink)}
   <h3>Right on your <em>phone.</em></h3>
   <p>Scan, combine, fix and sign from the phone in your pocket. No laptop, no upload, no waiting for a file to come back.</p>
  </div>
+</div></section>
+
+<section class="how band" id="how"><div class="wrap">
+ <h2 class="rv">Three taps from typo to fixed.</h2>
+ <ol class="flow stag">
+  <li><div class="dot">1</div><h4>Open a PDF</h4><p>Pick any document from your phone, or scan a paper one.</p></li>
+  <li><div class="dot">2</div><h4>Tap a highlighted line</h4><p>Type the new words. Retype matches the font, size and spacing.</p></li>
+  <li><div class="dot">3</div><h4>Save</h4><p>Keep it on your phone or share it on. Nothing is uploaded.</p></li>
+ </ol>
 </div></section>
 
 <section class="story band" id="features"><div class="wrap">
@@ -300,7 +339,10 @@ footer .logo{font-size:22px;color:var(--ink)}
  <p class="note">Android APK, free to download.</p>
 </div></section>
 
-<footer><div class="wrap"><a class="logo" href="#top">Retype</a><span>Edit a PDF in its own font. Nothing leaves this phone.</span><a href="https://github.com/syntax-error002/retype-opensource--offlinePDFeditor" target="_blank" rel="noopener">Source on GitHub</a></div></footer>
+<footer><div class="wrap">
+ <div><a class="logo" href="#top">Retype<i></i></a><p>Edit a PDF in its own font. Nothing leaves this phone.</p></div>
+ <nav class="fl" aria-label="Footer"><a href="https://qgxhbwqxkwtwonbossxm.supabase.co/storage/v1/object/public/downloads/Retype.apk">Download APK</a><a href="https://github.com/syntax-error002/retype-opensource--offlinePDFeditor" target="_blank" rel="noopener">GitHub</a><a href="https://github.com/syntax-error002/retype-opensource--offlinePDFeditor/issues" target="_blank" rel="noopener">Report an issue</a></nav>
+</div></footer>
 
 <script>
 {
@@ -385,6 +427,13 @@ const lines=[['Due in 14 days',60,0],['Due in 14 days from today',75,1]];
 let li=0;
 function strict(){const [t,w,bad]=lines[li];sline.textContent=t;meter.style.width=w+'%';meter.style.background=bad?'#c98a00':'#1f8a4c';warn.classList.toggle('on',!!bad);ok.style.opacity=bad?0:1;li=(li+1)%2}
 strict();if(!reduce)setInterval(strict,3200);
+
+/* GitHub star count */
+fetch('https://api.github.com/repos/syntax-error002/retype-opensource--offlinePDFeditor').then(r=>r.ok?r.json():null).then(j=>{
+ if(!j||typeof j.stargazers_count!=='number')return;const n=String(j.stargazers_count);
+ document.querySelectorAll('[data-stars]').forEach(e=>e.textContent=n);
+ document.querySelectorAll('a.ghost[href*="github.com"]').forEach(a=>{const c=document.createElement('span');c.className='cnt';c.textContent=n;a.appendChild(c)});
+}).catch(()=>{});
 
 /* nav border + parallax */
 const nav=document.getElementById('nav'),stage=document.getElementById('stage');
