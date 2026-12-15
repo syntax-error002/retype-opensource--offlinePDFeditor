@@ -11,7 +11,8 @@ Fully offline. Completely free. Right on your phone.
 
 <a href="https://qgxhbwqxkwtwonbossxm.supabase.co/storage/v1/object/public/downloads/Retype.apk"><img src="https://img.shields.io/badge/Download-APK-24308f?style=for-the-badge&logo=android&logoColor=white" alt="Download the Retype APK"></a>
 <a href="https://syntax-error002.github.io/retype-opensource--offlinePDFeditor/"><img src="https://img.shields.io/badge/Website-visit-111216?style=for-the-badge" alt="Retype website"></a>
-<a href="https://github.com/syntax-error002/retype-opensource--offlinePDFeditor/stargazers"><img src="https://img.shields.io/github/stars/syntax-error002/retype-opensource--offlinePDFeditor?style=for-the-badge&color=f5f5f1&labelColor=111216" alt="GitHub stars"></a>
+<a href="https://github.com/syntax-error002/retype-offline-pdf-editor"><img src="https://img.shields.io/github/stars/syntax-error002/retype-offline-pdf-editor?style=for-the-badge&color=f5f5f1&labelColor=111216" alt="Stars on the Retype code repo"></a>
+<a href="https://github.com/syntax-error002/retype-offline-pdf-editor"><img src="https://img.shields.io/badge/Source-code-111216?style=for-the-badge&logo=github" alt="Retype source code"></a>
 
 <br>
 
@@ -78,7 +79,7 @@ Retype does not request internet permission, so it cannot send your files anywhe
 
 ## This repository
 
-This repo hosts the Retype website, published with GitHub Pages at **[syntax-error002.github.io/retype-opensource--offlinePDFeditor](https://syntax-error002.github.io/retype-opensource--offlinePDFeditor/)**.
+The app's source code lives in **[syntax-error002/retype-offline-pdf-editor](https://github.com/syntax-error002/retype-offline-pdf-editor)**. This repo hosts the Retype website, published with GitHub Pages at **[syntax-error002.github.io/retype-opensource--offlinePDFeditor](https://syntax-error002.github.io/retype-opensource--offlinePDFeditor/)**.
 
 ```
 index.html        the whole site: HTML, CSS and JavaScript, no build step
@@ -96,11 +97,11 @@ python3 -m http.server 8000
 
 ## Feedback
 
-Found a bug or have an idea? [Open an issue](https://github.com/syntax-error002/retype-opensource--offlinePDFeditor/issues).
+Found a bug or have an idea? [Open an issue on the code repo](https://github.com/syntax-error002/retype-offline-pdf-editor/issues).
 
 <div align="center">
 <br>
 
-**If Retype saves you a trip to the laptop, a star on this repo helps other people find it.**
+**If Retype saves you a trip to the laptop, [star the code repo](https://github.com/syntax-error002/retype-offline-pdf-editor). It helps other people find it.**
 
 </div>
